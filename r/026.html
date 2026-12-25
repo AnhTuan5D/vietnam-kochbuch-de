@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Bò nướng vỉ (Gegrilltes Rindfleisch vom Rost) — Einkaufsliste</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F1F0EC;
+      --ink: #22211F;
+      --muted: #78746C;
+      --seal: #A62C24;
+      --line: #DFDDD6;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Be Vietnam Pro", -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      min-height: 100vh;
+      padding: 28px 20px 110px;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 480px; margin: 0 auto; }
+    .top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .kicker {
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    h1 {
+      font-size: 20px;
+      font-weight: 400;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      line-height: 1.35;
+    }
+    .vi-orig {
+      font-size: 12px;
+      font-style: italic;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+    .seal-badge {
+      flex-shrink: 0;
+      width: 34px;
+      height: 34px;
+      border: 1.5px solid var(--seal);
+      border-radius: 4px;
+      color: var(--seal);
+      font-size: 11px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      letter-spacing: 0.04em;
+    }
+    .list {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      border-top: 1px solid var(--line);
+      padding-top: 12px;
+    }
+    .group-head {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      margin: 14px 0 6px;
+    }
+    .item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 11px 6px;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.045);
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: 300;
+      line-height: 1.45;
+    }
+    .item input {
+      width: 19px;
+      height: 19px;
+      accent-color: var(--seal);
+      flex-shrink: 0;
+    }
+    .item input:checked + span {
+      text-decoration: line-through;
+      color: var(--muted);
+    }
+    .empty { font-size: 14px; color: var(--muted); padding: 16px 0; }
+    .dock {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(241, 240, 236, 0.94);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid var(--line);
+      padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+    }
+    .dock-inner {
+      max-width: 480px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .btn {
+      appearance: none;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 400;
+      padding: 13px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      border: 1px solid var(--ink);
+      background: transparent;
+      color: var(--ink);
+    }
+    .btn-primary {
+      background: var(--seal);
+      border-color: var(--seal);
+      color: #FAF9F6;
+    }
+    .back {
+      display: inline-block;
+      margin-top: 24px;
+      font-size: 12px;
+      color: var(--muted);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="top">
+      <div>
+        <div class="kicker">Familien-Kochbuch · Zutatenliste</div>
+        <h1>Bò nướng vỉ (Gegrilltes Rindfleisch vom Rost)</h1>
+        <div class="vi-orig">Bò Nướng Vỉ</div>
+      </div>
+      <div class="seal-badge">26</div>
+    </header>
+
+    <section class="list">
+      <label class="item" for="i1"><input type="checkbox" id="i1" data-key="de-026-1" /><span>1,5 kg zartes Rindfleisch (Roastbeef)</span></label><label class="item" for="i2"><input type="checkbox" id="i2" data-key="de-026-2" /><span>25 g gehacktes Zitronengras</span></label><label class="item" for="i3"><input type="checkbox" id="i3" data-key="de-026-3" /><span>25 g gehackter Knoblauch</span></label><label class="item" for="i4"><input type="checkbox" id="i4" data-key="de-026-4" /><span>1 Schalotte</span></label><label class="item" for="i5"><input type="checkbox" id="i5" data-key="de-026-5" /><span>1/2 TL Fünf-Gewürze-Pulver</span></label><label class="item" for="i6"><input type="checkbox" id="i6" data-key="de-026-6" /><span>3 EL Honig</span></label><label class="item" for="i7"><input type="checkbox" id="i7" data-key="de-026-7" /><span>5 EL Sojasauce</span></label><label class="item" for="i8"><input type="checkbox" id="i8" data-key="de-026-8" /><span>1 EL Sesamöl</span></label><label class="item" for="i9"><input type="checkbox" id="i9" data-key="de-026-9" /><span>Zucker oder 1/2 TL Glutamat (nach Geschmack)</span></label><label class="item" for="i10"><input type="checkbox" id="i10" data-key="de-026-10" /><span>2 TL gemahlener Pfeffer</span></label><label class="item" for="i11"><input type="checkbox" id="i11" data-key="de-026-11" /><span>100 g weißer Sesam</span></label><label class="item" for="i12"><input type="checkbox" id="i12" data-key="de-026-12" /><span>Pflanzenöl</span></label><label class="item" for="i13"><input type="checkbox" id="i13" data-key="de-026-13" /><span>50 g aromatische Butter (geschmolzen in einer Schale)</span></label><label class="item" for="i14"><input type="checkbox" id="i14" data-key="de-026-14" /><span>2 Köpfe Kopfsalat, Koriander und gemischte Kräuter</span></label><label class="item" for="i15"><input type="checkbox" id="i15" data-key="de-026-15" /><span>200 g eingelegtes Gemüse (Đồ chua)</span></label><label class="item" for="i16"><input type="checkbox" id="i16" data-key="de-026-16" /><span>4 mittelgroße runde Tomaten</span></label><label class="item" for="i17"><input type="checkbox" id="i17" data-key="de-026-17" /><span>2 rote Spitzpaprika</span></label><label class="item" for="i18"><input type="checkbox" id="i18" data-key="de-026-18" /><span>4 EL Salz-Pfeffer-Mischung</span></label>
+    </section>
+
+    <a class="back" href="../index.html">← Alle 70 Rezepte</a>
+  </main>
+
+  <div class="dock">
+    <div class="dock-inner">
+      <button class="btn btn-primary" id="btn-share" type="button">In Notizen speichern</button>
+      <button class="btn" id="btn-copy" type="button">Liste kopieren</button>
+    </div>
+  </div>
+
+  <script>
+    const SHARE_TITLE = "Bò nướng vỉ (Gegrilltes Rindfleisch vom Rost)";
+    const SHARE_TEXT = "Bò nướng vỉ (Gegrilltes Rindfleisch vom Rost)\n\n☐ 1,5 kg zartes Rindfleisch (Roastbeef)\n☐ 25 g gehacktes Zitronengras\n☐ 25 g gehackter Knoblauch\n☐ 1 Schalotte\n☐ 1/2 TL Fünf-Gewürze-Pulver\n☐ 3 EL Honig\n☐ 5 EL Sojasauce\n☐ 1 EL Sesamöl\n☐ Zucker oder 1/2 TL Glutamat (nach Geschmack)\n☐ 2 TL gemahlener Pfeffer\n☐ 100 g weißer Sesam\n☐ Pflanzenöl\n☐ 50 g aromatische Butter (geschmolzen in einer Schale)\n☐ 2 Köpfe Kopfsalat, Koriander und gemischte Kräuter\n☐ 200 g eingelegtes Gemüse (Đồ chua)\n☐ 4 mittelgroße runde Tomaten\n☐ 2 rote Spitzpaprika\n☐ 4 EL Salz-Pfeffer-Mischung";
+
+    document.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+      const k = 'vk_' + cb.dataset.key;
+      cb.checked = localStorage.getItem(k) === '1';
+      cb.addEventListener('change', () => localStorage.setItem(k, cb.checked ? '1' : '0'));
+    });
+
+    const btnShare = document.getElementById('btn-share');
+    const btnCopy = document.getElementById('btn-copy');
+
+    async function copyList() {
+      try {
+        await navigator.clipboard.writeText(SHARE_TEXT);
+        btnCopy.textContent = 'Kopiert ✓';
+        setTimeout(() => (btnCopy.textContent = 'Liste kopieren'), 2000);
+      } catch (e) {
+        prompt('Liste kopieren:', SHARE_TEXT);
+      }
+    }
+
+    btnCopy.addEventListener('click', copyList);
+
+    btnShare.addEventListener('click', async () => {
+      if (navigator.share) {
+        try {
+          await navigator.share({ title: SHARE_TITLE, text: SHARE_TEXT });
+          return;
+        } catch (e) {
+          if (e.name === 'AbortError') return;
+        }
+      }
+      await copyList();
+      btnShare.textContent = 'Kopiert – in Notizen einfügen ✓';
+      setTimeout(() => (btnShare.textContent = 'In Notizen speichern'), 2500);
+    });
+  </script>
+</body>
+</html>
